@@ -56,6 +56,19 @@ dependency_profiles:
         xxh3_64: ""
 
 versions:
+  - version: 1.26.70
+    package_version: 1.26.7003.0
+    sdk: true
+    url: http://assets1.xboxlive.com/14/0c7bfc27-de4f-4c3a-831a-89812039e306/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.7003.0.ebc70836-53bf-4aff-83d8-55defcd95a99/Microsoft.MinecraftUWP_1.26.7003.0_x64__8wekyb3d8bbwe.msixvc
+    sha256: 1e6823c1410997052063f97274fba2a1333bd6fae2d84d5dc70fe0759bf5c520
+    xxh3_64: 8344fb006afe6c27
+    mirror_urls:
+      - url: https://github.com/OnixClient/onix_compatible_appx/releases/download/1.26.70/1.26.70.msixvc
+        sha256: 1e6823c1410997052063f97274fba2a1333bd6fae2d84d5dc70fe0759bf5c520
+        xxh3_64: 8344fb006afe6c27
+    xdelta_url: https://github.com/OnixClient/onix_compatible_appx/releases/download/1.26.70/1.26.70.msixvc.xdelta3
+    xdelta_sha256: 9856c3b63b7dee5ff7656ad05880ab58bff8dc30fa817047d9ab673a9105bf1e
+    xdelta_xxh3_64: fcce967789bb83fd
   - version: 1.26.65
     package_version: 1.26.6501.0
     url: http://assets1.xboxlive.com/8/19ef2a46-d048-420e-93f1-1d386d81c65d/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.6501.0.2e8f9d04-0703-4a00-a3fd-2af9560248db/Microsoft.MinecraftUWP_1.26.6501.0_x64__8wekyb3d8bbwe.msixvc
