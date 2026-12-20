@@ -1,9 +1,15 @@
 [
   {
     "name": "Village & Pillage",
-    "version_range": "1.8.0-1.11.4",
-    "file": "1.8.0-1.11.4.png",
-    "small_file": "small_1.8.0-1.11.4.jpg"
+    "version_range": "1.8.0-1.13.3",
+    "file": "1.8.0-1.13.3.png",
+    "small_file": "small_1.8.0-1.13.3.jpg"
+  },
+  {
+    "name": "Buzzy Bees",
+    "version_range": "1.14.0-1.14.60",
+    "file": "1.14.0-1.14.60.png",
+    "small_file": "small_1.14.0-1.14.60.jpg"
   },
   {
     "name": "Nether Update",
