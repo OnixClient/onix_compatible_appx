@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Village & Pillage",
+    "version_range": "1.8.0-1.11.4",
+    "file": "1.8.0-1.11.4.png",
+    "small_file": "small_1.8.0-1.11.4.jpg"
+  },
+  {
+    "name": "Nether Update",
+    "version_range": "1.16.0-1.16.221",
+    "file": "1.16.0-1.16.221.png",
+    "small_file": "small_1.16.0-1.16.221.jpg"
+  },
+  {
+    "name": "Caves & Cliffs Part I",
+    "version_range": "1.17.0-1.17.41",
+    "file": "1.17.0-1.17.41.png",
+    "small_file": "small_1.17.0-1.17.41.jpg"
+  },
+  {
+    "name": "Caves & Cliffs Part II",
+    "version_range": "1.18.0-1.18.33",
+    "file": "1.18.0-1.18.33.png",
+    "small_file": "small_1.18.0-1.18.33.jpg"
+  },
+  {
+    "name": "The Wild Update",
+    "version_range": "1.19.0-1.19.83",
+    "file": "1.19.0-1.19.83.png",
+    "small_file": "small_1.19.0-1.19.83.jpg"
+  },
+  {
+    "name": "Trails & Tales",
+    "version_range": "1.20.0-1.20.41",
+    "file": "1.20.0-1.20.41.png",
+    "small_file": "small_1.20.0-1.20.41.jpg"
+  },
+  {
+    "name": "Armored Paws",
+    "version_range": "1.20.80-1.20.81",
+    "file": "1.20.80-1.20.81.png",
+    "small_file": "small_1.20.80-1.20.81.jpg"
+  },
+  {
+    "name": "Tricky Trials",
+    "version_range": "1.21.0-1.21.31",
+    "file": "1.21.0-1.21.31.png",
+    "small_file": "small_1.21.0-1.21.31.jpg"
+  },
+  {
+    "name": "Bundles of Bravery",
+    "version_range": "1.21.40-1.21.44",
+    "file": "1.21.40-1.21.44.png",
+    "small_file": "small_1.21.40-1.21.44.jpg"
+  },
+  {
+    "name": "The Garden Awakens",
+    "version_range": "1.21.50-1.21.62",
+    "file": "1.21.50-1.21.62.png",
+    "small_file": "small_1.21.50-1.21.62.jpg"
+  },
+  {
+    "name": "Spring to Life",
+    "version_range": "1.21.70-1.21.84",
+    "file": "1.21.70-1.21.84.png",
+    "small_file": "small_1.21.70-1.21.84.jpg"
+  },
+  {
+    "name": "Chase the Skies",
+    "version_range": "1.21.90-1.21.101",
+    "file": "1.21.90-1.21.101.png",
+    "small_file": "small_1.21.90-1.21.101.jpg"
+  },
+  {
+    "name": "The Copper Age",
+    "version_range": "1.21.111-1.21.124",
+    "file": "1.21.111-1.21.124.png",
+    "small_file": "small_1.21.111-1.21.124.jpg"
+  },
+  {
+    "name": "Mounts of Mayhem",
+    "version_range": "1.21.130-26.3",
+    "file": "1.21.130-26.3.png",
+    "small_file": "small_1.21.130-26.3.jpg"
+  },
+  {
+    "name": "Tiny Takeover",
+    "version_range": "26.10-26.23",
+    "file": "26.10-26.23.png",
+    "small_file": "small_26.10-26.23.jpg"
+  },
+  {
+    "name": "Chaos Cubed",
+    "version_range": "26.30-26.45",
+    "file": "26.30-26.45.png",
+    "small_file": "small_26.30-26.45.jpg"
+  },
+  {
+    "name": "Wilderness Bound",
+    "version_range": "26.50-26.66",
+    "file": "26.50-26.66.png",
+    "small_file": "small_26.50-26.66.jpg"
+  },
+  {
+    "name": "Deep Freeze",
+    "version_range": "26.70-26.71",
+    "file": "26.70-26.71.png",
+    "small_file": "small_26.70-26.71.jpg"
+  }
+]
